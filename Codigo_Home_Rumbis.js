@@ -167,12 +167,12 @@
       titulo: "Lo que tu perro necesita de verdad",   /* título de la página para Google (no se ve) */
       segundos: 6,
       slides: [
-        { imgCompu: "https://i.ibb.co/mr2ZtBjs/1web26x1.webp",
-          imgCelu: "https://i.ibb.co/CRBbKcM/1cel.webp",
+        { imgCompu: "https://i.ibb.co/TBHt9XLJ/1nav.jpg",
+          imgCelu: "https://i.ibb.co/ksbmt3d6/1celnav.jpg",
           url: "/paseos-y-viajes/arneses/",
           alt: "Lo que tu perro necesita de verdad. Paseo, juego, cuidado, accesorios y snacks, todo seleccionado por educadores caninos, pensando en su bienestar." },
-        { imgCompu: "https://i.ibb.co/jvd4nrn6/2web26x1.webp",
-          imgCelu: "https://i.ibb.co/7dqWJf0F/2cel.webp",
+        { imgCompu: "https://i.ibb.co/4whjGDQJ/2nav.jpg",
+          imgCelu: "https://i.ibb.co/23Mx4npQ/2celnav.jpg",
           url: "/productos/",
           alt: "6 cuotas sin interés. Envío a todo el país. Primer cambio de talle gratis." }
       ]
