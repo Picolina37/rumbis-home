@@ -167,12 +167,12 @@
       titulo: "Lo que tu perro necesita de verdad",   /* título de la página para Google (no se ve) */
       segundos: 6,
       slides: [
-        { imgCompu: "https://i.ibb.co/7Jtjz4vG/1webnav.jpg",
-          imgCelu: "https://i.ibb.co/Fb4GQgd4/1celnav.png",
+        { imgCompu: "https://i.ibb.co/nsM60CrD/1webnav.jpg",
+          imgCelu: "https://i.ibb.co/JRjXY5Sj/1celnav.png",
           url: "/paseos-y-viajes/arneses/",
           alt: "Esta Navidad regalá bienestar. Paseo, juego, cuidado, accesorios y snacks seleccionados por educadores caninos, pensando en su bienestar." },
-        { imgCompu: "https://i.ibb.co/8L276GnD/2webnav.jpg",
-          imgCelu: "https://i.ibb.co/SwmbCsZ8/2celnav.jpg",
+        { imgCompu: "https://i.ibb.co/NdpyZfg6/2webnav.jpg",
+          imgCelu: "https://i.ibb.co/23Mx4npQ/2celnav.jpg",
           url: "/productos/",
           alt: "Elegí tranquilo, del resto nos ocupamos nosotros. Envíos a todo el país, 6 cuotas sin interés y primer cambio gratis." }
       ]
