@@ -71,6 +71,13 @@
 (function () {
   "use strict";
 
+  /* Carpeta de GitHub desde la que se cargó este archivo. Los banners
+     se leen de ahí mismo, así no dependen de ningún sitio externo. */
+  var REPO = (function () {
+    var s = document.currentScript, m = /^(.*\/)Codigo_Home_Rumbis[^\/]*$/.exec((s && s.src || "").split("?")[0]);
+    return m ? m[1] : "https://cdn.jsdelivr.net/gh/Picolina37/rumbis-home@main/";
+  })();
+
   /* ==============================================================
      PANEL DE CONFIGURACION · EDITA SOLO ESTE BLOQUE
      ============================================================== */
@@ -167,12 +174,12 @@
       titulo: "Lo que tu perro necesita de verdad",   /* título de la página para Google (no se ve) */
       segundos: 6,
       slides: [
-        { imgCompu: "https://i.ibb.co/V0PsFT6p/1webnav.jpg",
-          imgCelu: "https://i.ibb.co/Gfq2WftS/1celnav.png",
+        { imgCompu: REPO + "banner1-compu.webp",
+          imgCelu: REPO + "banner1-celu.webp",
           url: "/paseos-y-viajes/arneses/",
           alt: "Esta Navidad regalá bienestar. Paseo, juego, cuidado, accesorios y snacks seleccionados por educadores caninos, pensando en su bienestar." },
-        { imgCompu: "https://i.ibb.co/xtv5tqDP/2webnav.jpg",
-          imgCelu: "https://i.ibb.co/0RJRDs5w/2celnav.jpg",
+        { imgCompu: REPO + "banner2-compu.webp",
+          imgCelu: REPO + "banner2-celu.webp",
           url: "/productos/",
           alt: "Elegí tranquilo, del resto nos ocupamos nosotros. Envíos a todo el país, 6 cuotas sin interés y primer cambio gratis." }
       ]
